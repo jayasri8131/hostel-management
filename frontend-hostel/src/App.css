@@ -1,0 +1,331 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Isometra&family=Libre+Baskerville:ital,wght@0,400..700;1,400..700&family=Libre+Caslon+Condensed:ital,wght@0,400..700;1,400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Smooch+Sans:wght@100..900&family=Tangerine:wght@400;700&display=swap');
+
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Isometra&family=Libre+Baskerville:ital,wght@0,400..700;1,400..700&family=Libre+Caslon+Condensed:ital,wght@0,400..700;1,400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Smooch+Sans:wght@100..900&family=Tangerine:wght@400;700&display=swap');
+
+
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+  margin: 0;
+  width: 100%;
+}
+
+body {
+  min-height: 100vh;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #f8fafc;
+  background-image:
+    linear-gradient(rgba(8, 15, 35, 0.55), rgba(8, 15, 35, 0.65)),
+    url("./assets/bg.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+nav,
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding: 18px 5%;
+  background: rgba(10, 20, 48, 0.95);
+  border-bottom: 2px solid #be185d;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+nav a,
+.navbar a {
+  color: #f8fafc;
+  text-decoration: none;
+  margin-right: 15px;
+  font-weight: bold;
+  transition: color 0.2s ease;
+}
+
+nav a:hover,
+.navbar a:hover {
+  color: #f9a8d4;
+}
+
+.container {
+  width: 90%;
+  max-width: 1150px;
+  min-height: calc(100vh - 70px);
+  margin: 0 auto;
+  padding: 35px 0;
+}
+
+.container:has(.card.auth) {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card.auth {
+  width: 100%;
+  max-width: 420px;
+  margin: auto;
+  padding: 32px;
+  color: #172554;
+  background: rgba(187, 182, 182, 0.94);
+  border: 1px solid rgba(249, 168, 212, 0.8);
+  border-top: 5px solid #be185d;
+  border-radius: 16px;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(8px);
+}
+
+.card.auth h1,
+.card.auth h2 {
+  color: #172554;
+  text-align: center;
+  margin-top: 0;
+  margin-bottom: 24px;
+}
+
+.card.auth p {
+  line-height: 1.6;
+}
+
+.card.auth > p {
+  text-align: center;
+  margin-bottom: 0;
+}
+
+.card.auth a {
+  color: #9d174d;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.card.auth a:hover {
+  color: #701a3c;
+  text-decoration: underline;
+}
+
+.card.auth form {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  box-shadow: none;
+  border: none;
+}
+
+
+h1,h2{
+  color: #f0eff7;
+  font-family: "Montserrat",serif;
+}
+h3{
+  color: #1e3a8a;
+  font-family: "Smooch Sans",sans-serif;
+}
+
+.container > div > h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.7);
+}
+
+.container form:not(.card.auth form) {
+  width: 100%;
+  max-width: 520px;
+  margin: 20px auto;
+  padding: 26px;
+  color: #172554;
+  background: rgba(255, 255, 255, 0.95);
+  border: 1px solid #f9a8d4;
+  border-radius: 14px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+label {
+  display: block;
+  margin: 12px 0 7px;
+  color: #172554;
+  font-weight: bold;
+}
+
+input,
+select,
+textarea {
+  display: block;
+  width: 100%;
+  padding: 12px 14px;
+  margin: 8px 0 16px;
+  font-family: inherit;
+  font-size: 15px;
+  color: #172554;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #be185d;
+  box-shadow: 0 0 0 3px rgba(190, 24, 93, 0.15);
+}
+
+input:disabled,
+select:disabled,
+textarea:disabled {
+  background: #e5e7eb;
+  cursor: not-allowed;
+}
+
+.card.auth input {
+  margin-bottom: 17px;
+}
+
+button {
+  padding: 11px 19px;
+  margin: 5px 5px 5px 0;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: bold;
+  color: #ffffff;
+  background: #9d174d;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+button:hover {
+  background: #701a3c;
+  transform: translateY(-1px);
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+button.secondary {
+  background: #172554;
+}
+
+button.secondary:hover {
+  background: #1e3a8a;
+}
+
+button.danger {
+  background: #9f1239;
+}
+
+button.danger:hover {
+  background: #881337;
+}
+
+.card.auth form button {
+  width: 100%;
+  margin: 8px 0;
+  padding: 13px;
+}
+
+.container table {
+  width: 100%;
+  max-width: 1050px;
+  margin: 25px auto;
+  border-collapse: collapse;
+  overflow: hidden;
+  color: #172554;
+  background: rgba(255, 255, 255, 0.96);
+  border-radius: 10px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+th,
+td {
+  padding: 13px;
+  text-align: left;
+  border: 1px solid #e5c7d6;
+}
+
+th {
+  color: #ffffff;
+  background: #172554;
+}
+
+tbody tr:nth-child(even) {
+  background: #fdf2f8;
+}
+
+tbody tr:hover {
+  background: #fce7f3;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.error {
+  padding: 12px;
+  color: #9f1239;
+  background: #fce7f3;
+  border: 1px solid #f9a8d4;
+  border-radius: 8px;
+}
+
+.success {
+  padding: 12px;
+  color: #14532d;
+  background: #dcfce7;
+  border-radius: 8px;
+}
+
+@media (max-width: 600px) {
+  body {
+    background-attachment: scroll;
+  }
+
+  .container {
+    width: 94%;
+    padding: 22px 0;
+  }
+
+  .card.auth {
+    max-width: 100%;
+    padding: 25px 20px;
+  }
+
+  nav,
+  .navbar {
+    padding: 14px 4%;
+  }
+
+  .container table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+
+  th,
+  td {
+    padding: 9px;
+  }
+}
