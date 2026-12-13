@@ -24,7 +24,7 @@ function App() {
                 </ProtectedRoute>
               }
             />
-            <Route path="*" element={<Navigate to="/students" replace />} />
+            <Route path="*" element={<Navigate to="/resident" replace />} />
           </Routes>
         </main>
       </BrowserRouter>
